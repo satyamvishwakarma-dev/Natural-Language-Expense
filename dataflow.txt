@@ -1,1 +1,4 @@
 User Input ➔ Checkpointer (loads history) ➔ PII Middleware (masks sensitive data) ➔ LLM + Tool Calls (extracts fields & runs DB actions) ➔ Checkpointer (saves state) ➔ Final Response.
+
+
+You type everyday sentences like "Spent ₹450 on lunch at the canteen" or "Paid ₹1,200 for metro recharge yesterday," and the LangChain agent automatically extracts the amount, category, date, and description and calls a custom @tool function to save it.

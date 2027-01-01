@@ -28,3 +28,17 @@ def get_expenses() -> str:
 
 
 
+@tool
+def delete_expense(expense: str) -> str:
+    """
+    Delete an expense from the expense tracker.
+
+    Args:
+        expense (str): The expense to delete.
+
+    Returns:
+        str: Confirmation message.
+    """
+    # Here you would add the logic to delete the expense from a database or file
+    return f"Expense '{expense}' deleted successfully!"
+
