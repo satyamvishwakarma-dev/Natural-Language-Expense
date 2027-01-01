@@ -48,4 +48,5 @@ COPY . .
 EXPOSE 8000
 
 # Run the application.
-CMD uvicorn '.venv.Lib.site-packages.httpx._transports.asgi:application' --host=0.0.0.0 --port=8000
+EXPOSE 8501
+CMD ["streamlit", "run", "app/main.py", "--server.port=8501", "--server.address=0.0.0.0"]
